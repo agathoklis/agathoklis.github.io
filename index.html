@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agathoklis Krimpenis</title>
+<meta name="description" content="Agathoklis Krimpenis — software engineer working with PHP and Go.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #606770;
+    --accent: #2d6cdf;
+    --card: #f5f6f8;
+    --border: #e3e5e8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115;
+      --fg: #e8e8e8;
+      --muted: #9aa0a6;
+      --accent: #6ea8fe;
+      --card: #181b21;
+      --border: #2a2e37;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 12vh 24px 12vh;
+  }
+  h1 {
+    font-size: 2rem;
+    margin: 0 0 .25rem;
+    letter-spacing: -0.02em;
+  }
+  .tagline {
+    color: var(--muted);
+    font-size: 1.05rem;
+    margin: 0 0 2.5rem;
+  }
+  h2 {
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--muted);
+    margin: 2.5rem 0 .75rem;
+  }
+  p { margin: 0 0 1rem; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+  .stack li {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: .3rem .7rem;
+    font-size: .9rem;
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+  footer {
+    margin-top: 4rem;
+    color: var(--muted);
+    font-size: .85rem;
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Agathoklis Krimpenis</h1>
+    <p class="tagline">Software engineer — PHP &amp; Go</p>
+
+    <h2>About</h2>
+    <p>
+      I build and maintain backend services and web applications. Most of my work
+      is in PHP and Go, with an interest in clean APIs, reliable systems, and
+      keeping things simple.
+    </p>
+
+    <h2>Stack</h2>
+    <ul class="stack">
+      <li>PHP</li>
+      <li>Go</li>
+      <li>MySQL / PostgreSQL</li>
+      <li>REST APIs</li>
+      <li>Linux</li>
+      <li>Docker</li>
+    </ul>
+
+    <h2>Links</h2>
+    <ul class="links">
+      <li><a href="https://github.com/agathoklis">GitHub</a></li>
+      <li><a href="mailto:agathoklis@gmail.com">Email</a></li>
+    </ul>
+
+    <footer>
+      &copy; <span id="year"></span> Agathoklis Krimpenis
+    </footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
